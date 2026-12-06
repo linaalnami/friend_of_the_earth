@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424669241668",
+    "project_id": "friend-of-the-earth",
+    "storage_bucket": "friend-of-the-earth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424669241668:android:2139d5ace59f1aed86f711",
+        "android_client_info": {
+          "package_name": "com.example.friend_of_the_earth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKTX7sU_ez17VhdSu_T6hOuJYybCoSN9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

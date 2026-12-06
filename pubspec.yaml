@@ -1,0 +1,38 @@
+name: friend_of_the_earth
+description: Friend of the Earth - cross-platform Flutter app. Full code + assets. Uses only local/dummy data and setState.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.2
+  image_picker: ^1.0.4
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.4.1
+  cloud_firestore: ^5.6.1
+  provider: ^6.1.2
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  supabase_flutter: ^2.12.0
+  geolocator: ^14.0.2
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
