@@ -43,6 +43,14 @@ Graduation project.
 <img width="1280" height="940" alt="WhatsApp Image 2026-12-07 at 11 05 50 PM" src="https://github.com/user-attachments/assets/30c9de57-1115-4b8e-8e4c-0190f2d2162c" />
 
 
+## 👥 Team
+
+- [Lina Alnami](https://github.com/linaalnami)
+- 
+
+
+
+
 
 
 
