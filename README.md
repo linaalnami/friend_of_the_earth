@@ -46,7 +46,7 @@ Graduation project.
 ## 👥 Team
 
 - [Lina Alnami](https://github.com/linaalnami)
-- 
+- [Aryj Alassiri](https://github.com/AryjAlassiri)
 
 
 
